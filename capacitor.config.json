@@ -1,0 +1,7 @@
+{
+  "appId": "com.iklaas.chat",
+  "appName": "Iklaas Chat",
+  "webDir": "www",
+  "server": { "url": "https://iklas-chat.pages.dev", "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
