@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "55440569522",
+    "project_id": "iklas-chat",
+    "storage_bucket": "iklas-chat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55440569522:android:29609726ed96e8b1a645ab",
+        "android_client_info": {
+          "package_name": "com.iklaas.chat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "55440569522-oofvlh5u4lo4afhd48imktrhmtvi3bdg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.iklaas.chat",
+            "certificate_hash": "37189dde41704f81615c1fd1d3425c6d1cf66274"
+          }
+        },
+        {
+          "client_id": "55440569522-3o15sjvfp3a29fln6tjuepgupkeimhh0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoxEnfp-IGPK5ERf9V-AZhYhMZbUNyEzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "55440569522-3o15sjvfp3a29fln6tjuepgupkeimhh0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
