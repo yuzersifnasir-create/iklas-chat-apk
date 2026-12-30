@@ -20,7 +20,27 @@ jobs:
       - name: Sync Capacitor config to Android
         run: npx cap sync android
       - name: Fixed signing key (so new APK installs over old)
-        run: mkdir -p ~/.android && cp res/debug.keystore ~/.android/debug.keystore
+        run: |
+          mkdir -p ~/.android && cp res/debug.keystore ~/.android/debug.keystore
+          cp res/debug.keystore android/app/iklaas.keystore
+          grep -q iklaasSign android/app/build.gradle || cat >> android/app/build.gradle <<'EOF'
+
+          android {
+              signingConfigs {
+                  iklaasSign {
+                      storeFile file('iklaas.keystore')
+                      storePassword 'android'
+                      keyAlias 'androiddebugkey'
+                      keyPassword 'android'
+                  }
+              }
+              buildTypes {
+                  debug {
+                      signingConfig signingConfigs.iklaasSign
+                  }
+              }
+          }
+          EOF
       - name: Android SDK licenses
         run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
       - name: Build debug APK
